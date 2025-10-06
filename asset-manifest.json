@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/photo-booth/static/css/main.2b994910.css",
+    "main.js": "/photo-booth/static/js/main.b1f4521f.js",
+    "static/js/453.54c2cabc.chunk.js": "/photo-booth/static/js/453.54c2cabc.chunk.js",
+    "index.html": "/photo-booth/index.html",
+    "main.2b994910.css.map": "/photo-booth/static/css/main.2b994910.css.map",
+    "main.b1f4521f.js.map": "/photo-booth/static/js/main.b1f4521f.js.map",
+    "453.54c2cabc.chunk.js.map": "/photo-booth/static/js/453.54c2cabc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2b994910.css",
+    "static/js/main.b1f4521f.js"
+  ]
+}
